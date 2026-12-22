@@ -4,7 +4,8 @@ PRODID:-//Hermes Agent//Becas maestria//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Becas maestria 2027-2028
-X-WR-CALDESC:Fechas esperadas para aplicar a becas de maestria en 2027 y mudarse en 2028. Confirmar al publicarse cada convocatoria.
+X-WR-CALDESC:Fechas esperadas para aplicar a becas de maestria en 2027 y mu
+ darse en 2028. Confirmar al publicarse cada convocatoria.
 X-WR-TIMEZONE:America/Lima
 BEGIN:VEVENT
 UID:becas-maestria-01-20270430@hermes.local
@@ -12,7 +13,8 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Cierre Fulbright Peru (beca de posgrado)
-DESCRIPTION:Cierre esperado de la beca de posgrado Fulbright Peru (EE.UU.\, inicio 2028). En 2026 fue 26 abr. Confirmar cuando salga la convocatoria.
+DESCRIPTION:Cierre esperado de la beca de posgrado Fulbright Peru (EE.UU.\,
+  inicio 2028). En 2026 fue 26 abr. Confirmar cuando salga la convocatoria.
 URL:https://www.fulbright.pe/becaposgradofulbright
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -27,7 +29,8 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:Cierre MEXT Japon (Research Student)
-DESCRIPTION:Ventana esperada ~30 abr-7 jun 2027 (Embajada del Japon en Lima). Inicio abril u octubre 2028. Confirmar al publicarse.
+DESCRIPTION:Ventana esperada ~30 abr-7 jun 2027 (Embajada del Japon en Lima
+ ). Inicio abril u octubre 2028. Confirmar al publicarse.
 URL:https://www.pe.emb-japan.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -42,7 +45,8 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Cierre KAIST primavera 2028
-DESCRIPTION:KAIST International Graduate Admission Spring 2028. Ventana esperada ~18 ago-1 sep 2027. Marcar la KAIST Scholarship en la aplicacion.
+DESCRIPTION:KAIST International Graduate Admission Spring 2028. Ventana esp
+ erada ~18 ago-1 sep 2027. Marcar la KAIST Scholarship en la aplicacion.
 URL:https://admission.kaist.ac.kr/intl-graduate/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -57,8 +61,10 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270904
 SUMMARY:Cierre DAAD STEM Alemania
-DESCRIPTION:DAAD Study Scholarships for STEM. Abre ~1 jun y cierra ~3 sep 2027. Inicio octubre 2028. 992 euros al mes. Solo maestrias sin matricula.
-URL:https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=57742130
+DESCRIPTION:DAAD Study Scholarships for STEM. Abre ~1 jun y cierra ~3 sep 2
+ 027. Inicio octubre 2028. 992 euros al mes. Solo maestrias sin matricula.
+URL:https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholars
+ hip-database?detail=57742130
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -72,7 +78,8 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:Cierre Chevening UK
-DESCRIPTION:Chevening 2028/29. Abre ~inicios de agosto y cierra ~6 octubre 2027. Inicio septiembre 2028. Pide 3 mastares y oferta incondicional.
+DESCRIPTION:Chevening 2028/29. Abre ~inicios de agosto y cierra ~6 octubre 
+ 2027. Inicio septiembre 2028. Pide 3 mastares y oferta incondicional.
 URL:https://www.chevening.org/scholarships/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -87,8 +94,11 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Mila: abre solicitud de supervisor (hasta 1 dic)
-DESCRIPTION:Mila Research MSc (Canada\, otono 2028). Solicitud de supervisor 15 oct-1 dic 2027 en MyMila. En paralelo\, admision a UdeM/McGill/Polytechnique.
-URL:https://mila.quebec/en/prospective-students-and-postdocs/research-programs/request-supervisor
+DESCRIPTION:Mila Research MSc (Canada\, otono 2028). Solicitud de superviso
+r 15 oct-1 dic 2027 en MyMila. En paralelo\, admision a UdeM/McGill/Polyte
+ chnique.
+URL:https://mila.quebec/en/prospective-students-and-postdocs/research-progr
+ ams/request-supervisor
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -102,8 +112,11 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
 SUMMARY:Erasmus Mundus 2028: revisar consorcios
-DESCRIPTION:Cada consorcio abre oct-nov 2027 y cierra dic 2027-ene 2028. Candidatos: EDISS\, DEAI\, AISS\, IPCVai\, EMILDAI. Beca completa: matricula + 1400 euros al mes.
-URL:https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters
+DESCRIPTION:Cada consorcio abre oct-nov 2027 y cierra dic 2027-ene 2028. Ca
+ndidatos: EDISS\, DEAI\, AISS\, IPCVai\, EMILDAI. Beca completa: matricula
+  + 1400 euros al mes.
+URL:https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/er
+ asmus-mundus-joint-masters
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -117,7 +130,9 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
 SUMMARY:Cierre MBZUAI MSc IA
-DESCRIPTION:MBZUAI MSc Artificial Intelligence (Emiratos\, otono 2028). Cierre esperado ~15 dic 2027. Beca completa: matricula + 15500 AED al mes + pasaje + seguro.
+DESCRIPTION:MBZUAI MSc Artificial Intelligence (Emiratos\, otono 2028). Cie
+rre esperado ~15 dic 2027. Beca completa: matricula + 15500 AED al mes + p
+ asaje + seguro.
 URL:https://mbzuai.ac.ae/admissions/graduate-masters-admissions
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -132,7 +147,8 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20280107
 DTEND;VALUE=DATE:20280108
 SUMMARY:KAIST otono 2028: abre (hasta 5 feb)
-DESCRIPTION:KAIST otono 2028: postulacion esperada ~7 ene-5 feb 2028. Alternativa si no se dio primavera 2028.
+DESCRIPTION:KAIST otono 2028: postulacion esperada ~7 ene-5 feb 2028. Alter
+ nativa si no se dio primavera 2028.
 URL:https://admission.kaist.ac.kr/intl-graduate/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -147,7 +163,8 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20280212
 DTEND;VALUE=DATE:20280213
 SUMMARY:GKS Corea: convocatoria
-DESCRIPTION:Global Korea Scholarship maestria via Embajada de Corea en Peru. Ventana esperada ~feb 2028 (en 2026: 12-25 feb). Inicio septiembre 2028.
+DESCRIPTION:Global Korea Scholarship maestria via Embajada de Corea en Peru
+ . Ventana esperada ~feb 2028 (en 2026: 12-25 feb). Inicio septiembre 2028.
 URL:https://www.studyinkorea.go.kr/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -157,3 +174,4 @@ DESCRIPTION:GKS Corea: convocatoria
 END:VALARM
 END:VEVENT
 END:VCALENDAR
+
