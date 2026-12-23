@@ -95,7 +95,7 @@ DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Mila: abre solicitud de supervisor (hasta 1 dic)
 DESCRIPTION:Mila Research MSc (Canada\, otono 2028). Solicitud de superviso
-r 15 oct-1 dic 2027 en MyMila. En paralelo\, admision a UdeM/McGill/Polyte
+ r 15 oct-1 dic 2027 en MyMila. En paralelo\, admision a UdeM/McGill/Polyte
  chnique.
 URL:https://mila.quebec/en/prospective-students-and-postdocs/research-progr
  ams/request-supervisor
@@ -113,7 +113,7 @@ DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
 SUMMARY:Erasmus Mundus 2028: revisar consorcios
 DESCRIPTION:Cada consorcio abre oct-nov 2027 y cierra dic 2027-ene 2028. Ca
-ndidatos: EDISS\, DEAI\, AISS\, IPCVai\, EMILDAI. Beca completa: matricula
+ ndidatos: EDISS\, DEAI\, AISS\, IPCVai\, EMILDAI. Beca completa: matricula
   + 1400 euros al mes.
 URL:https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/er
  asmus-mundus-joint-masters
@@ -131,7 +131,7 @@ DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
 SUMMARY:Cierre MBZUAI MSc IA
 DESCRIPTION:MBZUAI MSc Artificial Intelligence (Emiratos\, otono 2028). Cie
-rre esperado ~15 dic 2027. Beca completa: matricula + 15500 AED al mes + p
+ rre esperado ~15 dic 2027. Beca completa: matricula + 15500 AED al mes + p
  asaje + seguro.
 URL:https://mbzuai.ac.ae/admissions/graduate-masters-admissions
 TRANSP:TRANSPARENT
@@ -173,5 +173,73 @@ ACTION:DISPLAY
 DESCRIPTION:GKS Corea: convocatoria
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:becas-maestria-11-20280205@hermes.local
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280205
+DTEND;VALUE=DATE:20280206
+SUMMARY:Cierre NeuroData (Brain and Data Science)
+DESCRIPTION:Erasmus Mundus. Cierre esperado ~5 feb 2028 (en el ciclo 2027 f
+ ue 5 feb). Ventana ~nov 2027-feb 2028. Admite grado en ciencias exactas\, 
+ ingenieria y CS. Beca completa 1400 euros al mes.
+URL:https://neurodata-master.org/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Cierre NeuroData (Brain and Data Science)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:becas-maestria-12-20280227@hermes.local
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+SUMMARY:Cierre EMMBIOME (Biomedical Engineering)
+DESCRIPTION:Erasmus Mundus. Cierre esperado ~27 feb 2028 (patron nov-feb\; 
+ el 27 feb de 2026 cerro la llamada 2026-28). Acepta Computer Engineering &
+  Informatics e ingenierias.
+URL:https://emmbiome.eu/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Cierre EMMBIOME (Biomedical Engineering)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:becas-maestria-13-20280306@hermes.local
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280306
+DTEND;VALUE=DATE:20280307
+SUMMARY:Cierre imAGEin (Biology of Ageing)
+DESCRIPTION:Erasmus Mundus. Ventana esperada ene-mar 2028 (en el ciclo 2027
+ : 6 ene-6 mar). Admite bachelor STEM de 180 ECTS\; tracks biomedicos y com
+ putacionales.
+URL:https://life.univ-cotedazur.eu/international/imagein/application-and-re
+ gistration-to-emjm-imagein
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Cierre imAGEin (Biology of Ageing)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:becas-maestria-14-20280315@hermes.local
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280316
+SUMMARY:Cierre MICROSCOM (Microscopy with AI)
+DESCRIPTION:Erasmus Mundus. Primera cohorte sept 2027\; para sept 2028 revi
+ sar convocatoria a inicios de 2028 (en 2027 cerro 15 mar). Bachelor STEM\,
+  minimo 2:2\, IELTS.
+URL:https://microscom.eu/apply
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:Cierre MICROSCOM (Microscopy with AI)
+END:VALARM
+END:VEVENT
 END:VCALENDAR
-
