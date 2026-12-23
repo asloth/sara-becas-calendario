@@ -174,23 +174,6 @@ DESCRIPTION:GKS Corea: convocatoria
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:becas-maestria-11-20280205@hermes.local
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20280205
-DTEND;VALUE=DATE:20280206
-SUMMARY:Cierre NeuroData (Brain and Data Science)
-DESCRIPTION:Erasmus Mundus. Cierre esperado ~5 feb 2028 (en el ciclo 2027 f
- ue 5 feb). Ventana ~nov 2027-feb 2028. Admite grado en ciencias exactas\, 
- ingenieria y CS. Beca completa 1400 euros al mes.
-URL:https://neurodata-master.org/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:Cierre NeuroData (Brain and Data Science)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:becas-maestria-12-20280227@hermes.local
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20280227

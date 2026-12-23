@@ -38,9 +38,8 @@ events = [
      "Global Korea Scholarship maestria via Embajada de Corea en Peru. Ventana esperada ~feb 2028 (en 2026: 12-25 feb). Inicio septiembre 2028.",
      "https://www.studyinkorea.go.kr/"),
     # Bio + tecnologia (Erasmus Mundus): fechas esperadas del ciclo 2028 segun patron del ciclo 2027
-    ("2028-02-05", "Cierre NeuroData (Brain and Data Science)",
-     "Erasmus Mundus. Cierre esperado ~5 feb 2028 (en el ciclo 2027 fue 5 feb). Ventana ~nov 2027-feb 2028. Admite grado en ciencias exactas, ingenieria y CS. Beca completa 1400 euros al mes.",
-     "https://neurodata-master.org/"),
+    # NeuroData descartada el 23 dic 2026 (1.er año en Israel; beca 2028 en duda): None mantiene los UID del resto
+    None,
     ("2028-02-27", "Cierre EMMBIOME (Biomedical Engineering)",
      "Erasmus Mundus. Cierre esperado ~27 feb 2028 (patron nov-feb; el 27 feb de 2026 cerro la llamada 2026-28). Acepta Computer Engineering & Informatics e ingenierias.",
      "https://emmbiome.eu/"),
@@ -87,7 +86,10 @@ def main() -> None:
         "X-WR-CALDESC:Fechas esperadas para aplicar a becas de maestria en 2027 y mudarse en 2028. Confirmar al publicarse cada convocatoria.",
         "X-WR-TIMEZONE:America/Lima",
     ]
-    for i, (d, summary, desc, url) in enumerate(events, 1):
+    for i, ev in enumerate(events, 1):
+        if ev is None:
+            continue
+        d, summary, desc, url = ev
         y, m, dd = map(int, d.split("-"))
         start = date(y, m, dd)
         end = start + timedelta(days=1)
